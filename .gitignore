@@ -1,5 +1,1 @@
-src\DataManager.class
-src\Expense.class
-src\Habit.class
-src\Main.class
-src\StudyTopic.class
+*.class
