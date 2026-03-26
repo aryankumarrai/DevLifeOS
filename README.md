@@ -55,6 +55,7 @@ DevLifeOS/
 │   ├── expenses.csv
 │   ├── habits.csv
 │   └── study.csv
+├── .gitignore
 └── README.md
 ```
 *(Note: The `.csv` files in the `data` directory are generated automatically, but the `data` folder itself must exist).*
